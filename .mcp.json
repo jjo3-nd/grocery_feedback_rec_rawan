@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "instacart": {
+      "type": "streamable-http",
+      "url": "https://mcp.dev.instacart.tools/mcp",
+      "headers": {
+        "Authorization": "Bearer ${INSTACART_API_KEY}"
+      }
+    }
+  }
+}
